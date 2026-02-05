@@ -1,0 +1,263 @@
+:root {
+  --font-family-base: 'Inter', system-ui, -apple-system, sans-serif;
+  
+  /* SkyDoc Theme Inspired */
+  --sidebar-bg: #1C2333; /* Deep Dark Blue/Black */
+  --primary-color: #FCD34D; /* Golden Yellow */
+  --primary-hover: #FBBF24; 
+  --accent-teal: #4FD1C5; /* Teal for 'Folder' button */
+  
+  --secondary-color: #9CA3AF;
+  --background-body: #F3F4F6; /* Light Grey Background */
+  --surface-white: #FFFFFF; /* White Cards */
+  
+  --text-primary: #1F2937; /* Dark Gray for text */
+  --text-secondary: #6B7280; /* Lighter Gray */
+  --text-on-dark: #F9FAFB;
+  
+  --border-color: #E5E7EB;
+  --success-color: #10b981;
+  --danger-color: #ef4444;
+  
+  --card-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+  --input-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --card-radius: 12px;
+  --btn-radius: 8px;
+}
+
+body {
+  font-family: var(--font-family-base);
+  background-color: var(--background-body);
+  color: var(--text-primary);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: var(--primary-color);
+  transition: all 0.2s ease;
+}
+
+a:hover {
+  color: var(--primary-hover);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+}
+
+/* --- Buttons --- */
+.btn {
+  font-weight: 600;
+  border-radius: var(--btn-radius);
+  padding: 0.625rem 1.25rem;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  color: #1F2937 !important; /* Dark text on yellow */
+  font-weight: 700;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover) !important;
+  border-color: var(--primary-hover) !important;
+  transform: translateY(-1px);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+/* Teal Button Variant (Folder type actions) */
+.btn-teal {
+    background-color: var(--accent-teal);
+    color: white;
+    border: none;
+}
+.btn-teal:hover {
+    background-color: #38B2AC;
+    color: white;
+}
+
+.btn-outline-primary {
+  color: #1F2937 !important;
+  border-color: var(--primary-color) !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-color) !important;
+  color: #1F2937 !important;
+}
+
+/* --- Cards --- */
+.card {
+  border: 1px solid var(--border-color);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+  background: var(--surface-white);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-bottom: 1.5rem;
+}
+
+.card.hover-shadow:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+.card-header {
+  background-color: transparent;
+  border-bottom: 1px solid var(--border-color);
+  padding: 1.5rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+/* --- Inputs --- */
+.form-control {
+  padding: 0.75rem 1rem;
+  border-radius: var(--btn-radius);
+  border: 1px solid var(--border-color);
+  background-color: var(--surface-white);
+  color: var(--text-primary);
+  box-shadow: var(--input-shadow);
+  transition: all 0.2s;
+}
+
+.form-control:focus {
+  background-color: var(--surface-white);
+  color: var(--text-primary);
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 4px rgba(252, 211, 77, 0.2); /* Ring effect */
+}
+
+.form-label {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+/* --- Navbar --- */
+.navbar {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  background-color: var(--sidebar-bg) !important;
+  padding: 0.75rem 1.5rem;
+  border-bottom: none;
+}
+
+.navbar-brand {
+  font-weight: 800;
+  color: #FFFFFF !important;
+  font-size: 1.5rem;
+  letter-spacing: -0.04em;
+  display: flex;
+  align-items: center;
+}
+.navbar-brand i {
+    color: var(--primary-color);
+}
+
+/* Top Navbar Links - Mimic Sidebar items */
+.navbar-nav .nav-link {
+  font-weight: 600;
+  color: #9CA3AF !important; /* Muted text for inactive */
+  margin-right: 0.5rem;
+  padding: 0.5rem 1.25rem !important;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #FFFFFF !important;
+  background-color: rgba(255,255,255,0.1);
+}
+
+.navbar-nav .nav-link.active {
+  color: #1F2937 !important; /* Dark text */
+  background-color: var(--primary-color) !important; /* Yellow Bg */
+  font-weight: 700;
+}
+
+.navbar-nav .nav-link.active::after {
+  display: none; /* Remove underline */
+}
+
+/* --- Nav Pills (Fixing the issue) --- */
+.nav-pills .nav-link {
+  border-radius: 30px; /* Pillow shape pills */
+  padding: 0.5rem 1.5rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background-color: transparent;
+  border: 1px solid var(--border-color);
+  margin: 0 0.5rem;
+  transition: all 0.2s;
+}
+
+.nav-pills .nav-link:hover {
+  background-color: var(--background-body);
+  color: var(--primary-color);
+}
+
+.nav-pills .nav-link.active {
+  background-color: var(--primary-color) !important;
+  color: #121212 !important; /* Force dark text for yellow bg */
+  border-color: var(--primary-color);
+  box-shadow: 0 4px 6px -1px rgba(255, 193, 7, 0.2);
+}
+
+/* Bootstrap Overrides Restore */
+.bg-light {
+    background-color: #F8FAFC !important;
+    color: var(--text-primary) !important;
+}
+
+.text-muted {
+    color: var(--secondary-color) !important;
+}
+
+.text-dark {
+    color: var(--text-primary) !important;
+}
+
+.layout-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Utility classes */
+.avatar-placeholder {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: var(--primary-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.text-truncate-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+

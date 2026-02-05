@@ -1,0 +1,155 @@
+{
+    "Metro Manila": {
+        "Manila": ["Intramuros", "Sampaloc", "Tondo", "Malate", "Ermita", "Binondo", "Paco", "Pandacan", "Port Area", "Quiapo", "San Andres", "San Miguel", "San Nicolas", "Santa Ana", "Santa Cruz", "Santa Mesa"],
+        "Quezon City": ["Batasan Hills", "Commonwealth", "Holy Spirit", "Loyola Heights", "Tandang Sora", "Diliman", "Cubao", "Novaliches"],
+        "Makati": ["Bel-Air", "Poblacion", "San Lorenzo", "Urdaneta", "San Antonio", "Pio del Pilar", "Bangkal"],
+        "Taguig": ["Fort Bonifacio", "Upper Bicutan", "Lower Bicutan", "Western Bicutan"],
+        "Pasig": ["Ortigas Center", "San Antonio", "Ugong", "Kapitolyo"],
+        "Mandaluyong": ["Highway Hills", "Wack-Wack", "Plainview"],
+        "Marikina": ["Sto. Nino", "Malanday", "Concepcion"],
+        "Pasay": ["Baclaran", "Malibay"],
+        "Caloocan": ["Bagong Barrio", "Grace Park"],
+        "Las Piñas": ["Almanza", "Pamplona"],
+        "Muntinlupa": ["Alabang", "Ayala Alabang"],
+        "Parañaque": ["Baclaran", "BF Homes"],
+        "Valenzuela": ["Karuhatan", "Malanday"],
+        "Malabon": ["Potrero", "Tinajeros"],
+        "Navotas": ["North Bay Blvd"],
+        "San Juan": ["Greenhills"],
+        "Pateros": ["Aguho"]
+    },
+    "Abra": {},
+    "Agusan del Norte": {},
+    "Agusan del Sur": {},
+    "Aklan": {},
+    "Albay": {},
+    "Antique": {},
+    "Apayao": {},
+    "Aurora": {},
+    "Basilan": {},
+    "Bataan": {},
+    "Batanes": {},
+    "Batangas": {
+        "Batangas City": [],
+        "Lipa": [],
+        "Tanauan": []
+    },
+    "Benguet": {
+        "Baguio": ["Burnham-Legarda", "Camp 7", "Irisan", "Loakan"],
+        "La Trinidad": []
+    },
+    "Biliran": {},
+    "Bohol": {
+        "Tagbilaran": []
+    },
+    "Bukidnon": {},
+    "Bulacan": {
+        "Malolos": [],
+        "Meycauayan": [],
+        "San Jose del Monte": []
+    },
+    "Cagayan": {},
+    "Camarines Norte": {},
+    "Camarines Sur": {},
+    "Camiguin": {},
+    "Capiz": {},
+    "Catanduanes": {},
+    "Cavite": {
+        "Bacoor": [],
+        "Cavite City": [],
+        "Dasmarinas": [],
+        "Imus": [],
+        "Tagaytay": []
+    },
+    "Cebu": {
+        "Cebu City": ["Adlaon", "Apas", "Banilad", "Busay", "Camputhaw", "Guadalupe", "Lahug", "Mabolo", "Talamban"],
+        "Mandaue": ["Alang-alang", "Bakilid", "Banilad", "Basak", "Cabancalan", "Maguikay"],
+        "Lapu-Lapu": ["Agus", "Babag", "Bankal", "Basak", "Mactan", "Pusok"]
+    },
+    "Compostela Valley": {},
+    "Cotabato": {},
+    "Davao del Norte": {},
+    "Davao del Sur": {
+        "Davao City": ["Poblacion", "Talomo", "Agdao", "Buhangin", "Bunawan", "Toril", "Tugbok"]
+    },
+    "Davao Occidental": {},
+    "Davao Oriental": {},
+    "Dinagat Islands": {},
+    "Eastern Samar": {},
+    "Guimaras": {},
+    "Ifugao": {},
+    "Ilocos Norte": {},
+    "Ilocos Sur": {},
+    "Iloilo": {
+        "Iloilo City": []
+    },
+    "Isabela": {},
+    "Kalinga": {},
+    "La Union": {},
+    "Laguna": {
+        "Biñan": [],
+        "Cabuyao": [],
+        "Calamba": [],
+        "San Pablo": [],
+        "San Pedro": [],
+        "Santa Rosa": []
+    },
+    "Lanao del Norte": {},
+    "Lanao del Sur": {},
+    "Leyte": {},
+    "Maguindanao": {},
+    "Marinduque": {},
+    "Masbate": {},
+    "Misamis Occidental": {},
+    "Misamis Oriental": {
+        "Cagayan de Oro": []
+    },
+    "Mountain Province": {},
+    "Negros Occidental": {
+        "Bacolod": []
+    },
+    "Negros Oriental": {
+        "Dumaguete": []
+    },
+    "Northern Samar": {},
+    "Nueva Ecija": {},
+    "Nueva Vizcaya": {},
+    "Occidental Mindoro": {},
+    "Oriental Mindoro": {},
+    "Palawan": {
+        "Puerto Princesa": []
+    },
+    "Pampanga": {
+        "Angeles": [],
+        "San Fernando": []
+    },
+    "Pangasinan": {},
+    "Quezon": {},
+    "Quirino": {},
+    "Rizal": {
+        "Antipolo": []
+    },
+    "Romblon": {},
+    "Samar": {},
+    "Sarangani": {},
+    "Siquijor": {},
+    "Sorsogon": {},
+    "South Cotabato": {
+        "General Santos": []
+    },
+    "Southern Leyte": {},
+    "Sultan Kudarat": {},
+    "Sulu": {},
+    "Surigao del Norte": {},
+    "Surigao del Sur": {},
+    "Tarlac": {},
+    "Tawi-Tawi": {},
+    "Zambales": {
+        "Olongapo": []
+    },
+    "Zamboanga del Norte": {},
+    "Zamboanga del Sur": {
+        "Zamboanga City": []
+    },
+    "Zamboanga Sibugay": {}
+}

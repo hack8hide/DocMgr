@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.env
+.DS_Store
+*.log
+.vscode/
+
+# Ignore contents of uploads but keep the directory (if you add .gitkeep files later)
+api/uploads/**/*
+!api/uploads/**/.gitkeep
+
+# You might want to ignore the config file if it has real passwords
+# api/config.php
